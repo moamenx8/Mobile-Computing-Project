@@ -1,0 +1,22 @@
+{
+  "announcements": {
+    "welcome": {
+      "title": "Welcome to the Fall 2026 semester!",
+      "body": "Classes start on Saturday. Check your schedule in the app and visit Student Affairs for any registration issues.",
+      "timestamp": 1796461200000,
+      "author": "Student Affairs"
+    },
+    "library-hours": {
+      "title": "Library extended hours during finals",
+      "body": "The Central Library will stay open until 11:00 PM from 1 to 20 December.",
+      "timestamp": 1796558400000,
+      "author": "Central Library"
+    },
+    "lab-maintenance": {
+      "title": "Computer Lab 3 maintenance",
+      "body": "Lab 3 (Building C) is closed on Tuesday from 10:00 AM to 1:00 PM for network maintenance.",
+      "timestamp": 1796630400000,
+      "author": "IT Services"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "689571468490",
+    "firebase_url": "https://smart-campus-3272a-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smart-campus-3272a",
+    "storage_bucket": "smart-campus-3272a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689571468490:android:8a27cf529ace7244add033",
+        "android_client_info": {
+          "package_name": "com.kamilia.smart_campus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs_a_C_Xdko60E_EYDd7cRtp_9_zrIhzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
