@@ -1,0 +1,36 @@
+name: smart_campus
+description: Smart Campus App — Mobile Computing final project (Flutter + Firebase + Hive).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase (requirements 2, 3, 4)
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.0
+  cloud_firestore: ^6.0.2
+  firebase_database: ^12.0.2
+
+  # Offline storage (requirement 5)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.0
+
+  # REST API (requirement 6)
+  http: ^1.2.0
+
+  # Simple dependency injection / state
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
